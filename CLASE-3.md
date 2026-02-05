@@ -7,8 +7,9 @@
 - Una red puede ser publica y privada al mismo tiempo, depende desde que punto de vista se vea. 
 - Todo el internet es cableado y todos los paises estan conectados a estados unidos para tener conexion a internet.
 - Puerto de un sistema: 65535 
+- aircrack-ng curioso ejercicio de wifi
 
-## Comandos basicos de lunix
+## Comandos basicos de linux
 ### Navigation
 - pwd // print working directory
 - cd // change directory
@@ -63,6 +64,11 @@ adress resolution protocol, used to find the mac address (physical address) of a
 <img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/dfc57e69-7d1e-4195-b00e-c9b5f7849791" />
 
 - Todo protocolo tiene forma segura de ser usado.
+
+
+## VPN
+- Es como una caja fuerte y una mascara para acceder a una página web aparte 
+
 
 
 
