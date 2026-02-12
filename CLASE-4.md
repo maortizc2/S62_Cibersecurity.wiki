@@ -5,7 +5,7 @@
 - API: servicio que corre en el backed 
 - swagger: documentacion de API's estandarizada ayuda al desarrollo moderno, conjunto de herramientas que funcionan como diccionario. 
 - Es seguro uno mandar un query por metodo post? R/= no es muy seguro, la mejor forma es que la API haga la consulta a la base de datos, no la url.
-- 
+
 
 ## HTTP codes 
 <img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/2620df27-be9d-47b7-aaa4-15434247c584" />
@@ -24,6 +24,19 @@
 - Trace: donde estan los recursos  
 - Patch: para debug 
 
+## Autenticacion y autorizacion
+Autenticacion es quien es usted?, identifiquese. en la autorizacion son los permisos que tiene el usuario.
+- MFA
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/7d54302b-d478-480c-8093-e6061e8e5531" />
 
+- OTP: one time password 
 
-## Frameworks
+## URL, URI and Parameters
+
+**https://www.markdownguide.org/basic-syntax/**
+
+- https: protocolo 
+- wwww.: subdominio
+- marketdownguide.org: dominio 
+- .org: TLD
+- /basic-sytax: path
